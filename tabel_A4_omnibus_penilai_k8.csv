@@ -1,0 +1,19 @@
+spesifikasi,rating,respons,Wald_chi2,df,p,n_baris,var_layar,p_BH
+OLS cluster-robust,Aesthetics,|selisih| (besar),58.04777546482717,7,3.6990402473854405e-10,2807,,4.4388482968625286e-10
+Efek tetap layar,Aesthetics,|selisih| (besar),32.54850481074722,7,3.212735970371182e-05,2807,,
+Model campuran (LRT),Aesthetics,|selisih| (besar),58.836404681860586,7,2.576222359295868e-10,2807,0.1831914217316812,
+OLS cluster-robust,Aesthetics,selisih bertanda (arah),76.07756791026928,7,8.663013651099924e-14,2807,,1.7326027302199847e-13
+Efek tetap layar,Aesthetics,selisih bertanda (arah),64.20456789236614,7,2.1725699505648595e-11,2807,,
+Model campuran (LRT),Aesthetics,selisih bertanda (arah),-244.54740284711443,7,1.0,2807,0.8348589064349697,
+OLS cluster-robust,Usability,|selisih| (besar),32.66006499854643,7,3.0628972484694564e-05,2807,,3.0628972484694564e-05
+Efek tetap layar,Usability,|selisih| (besar),25.865118326252123,7,0.0005323931762887782,2807,,
+Model campuran (LRT),Usability,|selisih| (besar),34.22594216882135,7,1.5626012962412135e-05,2807,0.14711871978999896,
+OLS cluster-robust,Usability,selisih bertanda (arah),105.19625336451924,7,9.088804248918214e-20,2807,,5.453282549350929e-19
+Efek tetap layar,Usability,selisih bertanda (arah),95.82415544793936,7,7.840714285614705e-18,2807,,
+Model campuran (LRT),Usability,selisih bertanda (arah),-26.056347787925915,7,1.0,2807,0.8131456942997791,
+OLS cluster-robust,Design quality,|selisih| (besar),61.39710278272246,7,7.936497414191608e-11,2807,,1.1904746121287412e-10
+Efek tetap layar,Design quality,|selisih| (besar),38.29822632156543,7,2.659149389257182e-06,2807,,
+Model campuran (LRT),Design quality,|selisih| (besar),61.5719714147599,7,7.322220383715308e-11,2807,0.1684327192076956,
+OLS cluster-robust,Design quality,selisih bertanda (arah),78.72732561689102,7,2.503123395918382e-14,2807,,7.509370187755146e-14
+Efek tetap layar,Design quality,selisih bertanda (arah),70.46980443212615,7,1.1872530448844562e-12,2807,,
+Model campuran (LRT),Design quality,selisih bertanda (arah),,7,,2807,,

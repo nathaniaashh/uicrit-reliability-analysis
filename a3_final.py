@@ -1,6 +1,8 @@
 exec(open('prep_topics.py').read())
 from sklearn.metrics import adjusted_rand_score, normalized_mutual_info_score
-K=5
+import sys
+K=int(sys.argv[1]) if len(sys.argv)>1 else 5
+SFX='' if K==5 else f'_k{K}'
 nmf=NMF(K,init='random',random_state=42,max_iter=500).fit(X); W=nmf.transform(X); Hn=nmf.components_
 tops=topn(Hn,12); print('c_v NMF k=5:',round(coh(topn(Hn,10)),3))
 H['topic']=W.argmax(1); H['w_max']=W.max(1)/W.sum(1).clip(1e-12)
@@ -15,4 +17,4 @@ for t in range(K):
     ex=H[H.topic==t].sort_values('w_max',ascending=False).head(2)
     for e in ex.itertuples(): print('   >',e.doc[:230])
 print('\nrata2 bobot dominan:',H.w_max.mean().round(3))
-H.drop(columns=['tok']).to_pickle('H_topics.pkl'); pd.DataFrame(tops).T.to_csv('tabel_A3_topik_nmf_k5.csv',index=False)
+H.drop(columns=['tok']).to_pickle(f'H_topics{SFX}.pkl'); pd.DataFrame(tops).T.to_csv(f'tabel_A3_topik_nmf_k{K}.csv',index=False)
