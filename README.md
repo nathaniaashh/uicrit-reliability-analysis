@@ -52,6 +52,6 @@ Repository updates are tracked through Git commits. Each commit records addition
 
 The version corresponding to the revised manuscript is available at:
 
-**Commit:** [INSERT FINAL COMMIT HASH]
+**Commit:** 9d7282071c98184f021c074dbd168a3abe54b519
 
-**Commit URL:** [INSERT FINAL COMMIT PERMALINK]
+**Commit URL:** https://github.com/nathaniaashh/uicrit-reliability-analysis/commit/9d7282071c98184f021c074dbd168a3abe54b519 
